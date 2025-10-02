@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MDBootstrap Navbar</title>
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- MDB -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.0/mdb.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/home.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <!--Main Navigation-->
+    <header>
+      <!-- Navbar -->
+      <!-- Updated Responsive Navbar -->
+      <nav
+        class="navbar navbar-expand-lg navbar-dark fixed-top"
+        style="z-index: 2000; background-color: rgba(0, 0, 0, 0.7)"
+      >
+        <div class="container-fluid">
+          <!-- Navbar Brand/Logo -->
+          <a class="navbar-brand" href="#">
+            <strong>BrightMinds</strong>
+          </a>
+
+          <!-- Mobile Toggle Button (Always Visible) -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-mdb-toggle="collapse"
+            data-mdb-target="#navbarMainContent"
+            aria-controls="navbarMainContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <i class="fas fa-bars"></i>
+          </button>
+
+          <!-- Collapsible Content -->
+          <div class="collapse navbar-collapse" id="navbarMainContent">
+            <!-- Left Side Links -->
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="./index.html"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./html/contact.html" rel="nofollow"
+                  >Contact</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./html/courses.html" rel="nofollow"
+                  >Courses</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./html/adimssion.html" rel="nofollow"
+                  >Admission</a
+                >
+              </li>
+            </ul>
+
+            <!-- Right Side Icons -->
+            <ul class="navbar-nav list-inline">
+              <li class="nav-item">
+                <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                  <i class="fab fa-youtube"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                  <i class="fab fa-twitter"></i>
+                </a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                  <i class="fab fa-github"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- Navbar -->
+
+      <!-- Carousel wrapper -->
+      <div
+        id="introCarousel"
+        class="carousel slide carousel-fade shadow-2-strong"
+        data-mdb-ride="carousel"
+        data-mdb-carousel-init
+      >
+        <!-- Indicators -->
+        <div class="carousel-indicators">
+          <button
+            data-mdb-target="#introCarousel"
+            data-mdb-slide-to="0"
+            class="active"
+          ></button>
+          <button
+            data-mdb-target="#introCarousel"
+            data-mdb-slide-to="1"
+          ></button>
+          <button
+            data-mdb-target="#introCarousel"
+            data-mdb-slide-to="2"
+          ></button>
+        </div>
+
+        <!-- Inner -->
+        <div class="carousel-inner">
+          <!-- Single item -->
+          <div class="carousel-item active">
+            <div class="mask" style="background-color: rgba(0, 0, 0, 0.6)">
+              <div
+                class="d-flex justify-content-center align-items-center h-100"
+              >
+                <div class="text-white text-center" data-mdb-theme="dark">
+                  <h1 class="mb-3">Get Your Education today!</h1>
+                  <h5 class="mb-4">Your future starts now.</h5>
+                  <div class="three-sections text-center">
+                    <a
+                      class="btn btn-outline-light btn-lg m-2 section-box"
+                      target="_blank"
+                    >
+                      <i class="fas fa-chalkboard-teacher"></i>
+                      Empower your learning journey with expert-led tutorials
+                      and real-world projects.
+                    </a>
+                    <a class="btn btn-outline-light btn-lg m-2 section-box">
+                      <i class="fas fa-book-open"></i>
+                      Unlock the power of knowledge with well-structured, modern
+                      curriculum guides.
+                    </a>
+                    <a class="btn btn-outline-light btn-lg m-2 section-box">
+                      <i class="fas fa-user-graduate"></i>
+                      Build confidence with interactive lessons designed for
+                      students of all levels.
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Single item -->
+          <div class="carousel-item">
+            <div class="mask" style="background-color: rgba(0, 0, 0, 0.3)">
+              <div
+                class="d-flex justify-content-center align-items-center h-100"
+              >
+                <div class="text-white text-center">
+                  <h2>You can place here any content</h2>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Single item -->
+          <div class="carousel-item">
+            <div
+              class="mask"
+              style="
+                background: linear-gradient(
+                  45deg,
+                  rgba(29, 236, 197, 0.7),
+                  rgba(91, 14, 214, 0.7) 100%
+                );
+              "
+            >
+              <div
+                class="d-flex justify-content-center align-items-center h-100"
+              >
+                <div class="text-white text-center">
+                  <h2>And cover it with any mask</h2>
+                  <a
+                    class="btn btn-outline-light btn-lg m-2"
+                    href="https://mdbootstrap.com/docs/standard/content-styles/masks/"
+                    target="_blank"
+                    role="button"
+                    >Learn about masks</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Inner -->
+
+        <!-- Controls -->
+        <a
+          class="carousel-control-prev"
+          href="#introCarousel"
+          role="button"
+          data-mdb-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="sr-only">Previous</span>
+        </a>
+        <a
+          class="carousel-control-next"
+          href="#introCarousel"
+          role="button"
+          data-mdb-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="sr-only">Next</span>
+        </a>
+      </div>
+      <!-- Carousel wrapper -->
+    </header>
+    <!-- Hero Section -->
+    <hero-section>
+      <div class="hero-section">
+        <div class="our-courses d-flex justify-content-center mt-5 mb-5">
+          <h1><b>Our Popular Courses</b></h1>
+        </div>
+        <div class="container my-5">
+          <div class="card-group custom-card-group">
+            <!-- your 3 cards go here -->
+          </div>
+          <div class="card-group">
+            <div class="card">
+              <img
+                src="./assets/images/graphic-design.avif"
+                class="card-img-top"
+                alt="Hollywood Sign on The Hill"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Graphics Design</h5>
+                <p class="card-text">
+                  Explore creative design with tools like Adobe Photoshop and
+                  Illustrator. Learn color theory, typography, and branding to
+                  design eye-catching visuals for digital platforms.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">3 Months Course</small>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="./assets/images/web-development-course.webp"
+                class="card-img-top"
+                alt="Palm Springs Road"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Web Developement</h5>
+                <p class="card-text">
+                  Learn how to build modern, responsive websites using HTML,
+                  CSS, JavaScript, and frameworks like Bootstrap and React.
+                  Perfect for beginners and aspiring full-stack developers.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">6 Months Course</small>
+              </div>
+            </div>
+            <div class="card">
+              <img
+                src="./assets/images/networking.jpeg"
+                class="card-img-top"
+                alt="Los Angeles Skyscrapers"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Networking</h5>
+                <p class="card-text">
+                  Master the fundamentals of computer networks, IP addressing,
+                  and protocols. Understand how devices communicate and prepare
+                  for certifications like CCNA and CompTIA Network+.
+                </p>
+              </div>
+              <div class="card-footer">
+                <small class="text-muted">6 Months Course</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </hero-section>
+
+    <course-section>
+      <div class="course-section">
+        <div class="container-fluid mt-5">
+          <div class="row align-items-center">
+            <div class="col-md-6 right-side">
+              <div class="discount">
+                <h2>
+                  Register now and get a discount
+                  <span class="text-black">50%</span> discount until 1 January
+                </h2>
+              </div>
+              <div class="text">
+                <p>
+                  In aliquam, augue a gravida rutrum, ante nisl fermentum nulla,
+                  vitae tempor nisl ligula vel nunc. Proin quis mi malesuada,
+                  finibus tortor fermentum.
+                </p>
+              </div>
+              <div class="button d-flex justify-content-center">
+                <button class="btn btn-success">Register</button>
+              </div>
+            </div>
+            <!-- Left Side: Form -->
+            <div class="col-md-6 left-side">
+              <form>
+                <div class="mb-5">
+                  <h1>Search For Your Course</h1>
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="exampleInputEmail1"
+                    aria-describedby="emailHelp"
+                    placeholder="Course Name"
+                  />
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="exampleInputPassword1"
+                    placeholder="Catagory"
+                  />
+                </div>
+                <div class="mb-3">
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="exampleInputPassword1"
+                    placeholder="Degree"
+                  />
+                </div>
+                <div class="mb-3 form-check">
+                  <input
+                    type="checkbox"
+                    class="form-check-input"
+                    id="exampleCheck1"
+                  />
+                  <label class="form-check-label" for="exampleCheck1"
+                    >Check me out</label
+                  >
+                </div>
+                <button type="submit" class="btn btn-primary w-100">
+                  Submit
+                </button>
+              </form>
+            </div>
+
+            <!-- Right Side: Discount Text -->
+          </div>
+        </div>
+      </div>
+    </course-section>
+    <services-section>
+      <!-- Our Services Section -->
+      <section class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-5">Our Services</h2>
+
+          <!-- First Row -->
+          <div class="row mb-4">
+            <!-- Online Courses -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                  <i class="fas fa-laptop-code fa-3x text-primary mb-3"></i>
+                  <h4 class="card-title">Online Courses</h4>
+                  <p class="card-text">
+                    Access world-class education from anywhere with our
+                    interactive online learning platform.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Indoor Courses -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                  <i
+                    class="fas fa-chalkboard-teacher fa-3x text-success mb-3"
+                  ></i>
+                  <h4 class="card-title">Indoor Courses</h4>
+                  <p class="card-text">
+                    Hands-on learning experience in our state-of-the-art
+                    classrooms and labs.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Amazing Library -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                  <i class="fas fa-book-open fa-3x text-info mb-3"></i>
+                  <h4 class="card-title">Amazing Library</h4>
+                  <p class="card-text">
+                    Access to millions of books, journals, and digital resources
+                    24/7.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second Row -->
+          <div class="row">
+            <!-- Exceptional Professors -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                  <i class="fas fa-user-graduate fa-3x text-warning mb-3"></i>
+                  <h4 class="card-title">Exceptional Professors</h4>
+                  <p class="card-text">
+                    Learn from industry experts and renowned academic
+                    professionals.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Top Programs -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                  <i class="fas fa-trophy fa-3x text-danger mb-3"></i>
+                  <h4 class="card-title">Top Programs</h4>
+                  <p class="card-text">
+                    Nationally ranked programs designed for career success.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Graduate Diploma -->
+            <div class="col-md-4 mb-4">
+              <div class="card h-100 border-0 shadow-sm">
+                <div class="card-body text-center p-4">
+                  <i class="fas fa-scroll fa-3x text-secondary mb-3"></i>
+                  <h4 class="card-title">Graduate Diploma</h4>
+                  <p class="card-text">
+                    Advance your career with our prestigious graduate
+                    certification programs.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </services-section>
+
+    <Evnet-section>
+      <!-- Upcoming Events Section -->
+      <section class="py-5 bg-light">
+        <div class="container">
+          <h2 class="text-center mb-5">Upcoming Events</h2>
+
+          <!-- Event 1 -->
+          <div class="row align-items-center g-4 mb-5">
+            <!-- Date Details (Left) -->
+            <div class="col-lg-5">
+              <div class="p-4 p-lg-5 bg-white shadow-sm rounded">
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="bg-primary text-white rounded p-3 text-center me-4"
+                  >
+                    <span class="d-block fs-2 fw-bold">15</span>
+                    <span class="d-block text-uppercase">Oct</span>
+                  </div>
+                  <div>
+                    <h3 class="mb-1">Annual Science Fair</h3>
+                    <div class="d-flex text-muted mb-2">
+                      <i class="fas fa-clock me-2 mt-1"></i>
+                      <span>10:00 AM - 4:00 PM</span>
+                    </div>
+                    <div class="d-flex text-muted">
+                      <i class="fas fa-map-marker-alt me-2 mt-1"></i>
+                      <span>University Main Campus</span>
+                    </div>
+                  </div>
+                </div>
+                <p class="mb-4">
+                  Join us for our biggest science exhibition featuring student
+                  projects, robotics demonstrations, and guest lectures from
+                  industry experts.
+                </p>
+                <a href="#" class="btn btn-primary">Register Now</a>
+              </div>
+            </div>
+
+            <!-- Event Image (Right) -->
+            <div class="col-lg-7">
+              <img
+                src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                alt="Science Fair"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+
+          <!-- Event 2 -->
+          <div class="row align-items-center g-4 mb-5 flex-lg-row-reverse">
+            <!-- Date Details (Right) -->
+            <div class="col-lg-5">
+              <div class="p-4 p-lg-5 bg-white shadow-sm rounded">
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="bg-success text-white rounded p-3 text-center me-4"
+                  >
+                    <span class="d-block fs-2 fw-bold">22</span>
+                    <span class="d-block text-uppercase">Nov</span>
+                  </div>
+                  <div>
+                    <h3 class="mb-1">Cultural Festival</h3>
+                    <div class="d-flex text-muted mb-2">
+                      <i class="fas fa-clock me-2 mt-1"></i>
+                      <span>9:00 AM - 8:00 PM</span>
+                    </div>
+                    <div class="d-flex text-muted">
+                      <i class="fas fa-map-marker-alt me-2 mt-1"></i>
+                      <span>University Grounds</span>
+                    </div>
+                  </div>
+                </div>
+                <p class="mb-4">
+                  Experience a day filled with music, dance, food, and art from
+                  around the world. Student performances and international
+                  cuisine stalls.
+                </p>
+                <a href="#" class="btn btn-success">Learn More</a>
+              </div>
+            </div>
+
+            <!-- Event Image (Left) -->
+            <div class="col-lg-7">
+              <img
+                src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                alt="Cultural Festival"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+
+          <!-- Event 3 -->
+          <div class="row align-items-center g-4">
+            <!-- Date Details (Left) -->
+            <div class="col-lg-5">
+              <div class="p-4 p-lg-5 bg-white shadow-sm rounded">
+                <div class="d-flex align-items-center mb-3">
+                  <div
+                    class="bg-warning text-dark rounded p-3 text-center me-4"
+                  >
+                    <span class="d-block fs-2 fw-bold">05</span>
+                    <span class="d-block text-uppercase">Dec</span>
+                  </div>
+                  <div>
+                    <h3 class="mb-1">Career Fair</h3>
+                    <div class="d-flex text-muted mb-2">
+                      <i class="fas fa-clock me-2 mt-1"></i>
+                      <span>11:00 AM - 3:00 PM</span>
+                    </div>
+                    <div class="d-flex text-muted">
+                      <i class="fas fa-map-marker-alt me-2 mt-1"></i>
+                      <span>Convocation Hall</span>
+                    </div>
+                  </div>
+                </div>
+                <p class="mb-4">
+                  Meet recruiters from top companies and explore internship
+                  opportunities. Resume reviews and mock interviews available.
+                </p>
+                <a href="#" class="btn btn-warning text-dark">View Companies</a>
+              </div>
+            </div>
+
+            <!-- Event Image (Right) -->
+            <div class="col-lg-7">
+              <img
+                src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                alt="Career Fair"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+
+          <!-- View All Button -->
+          <div class="text-center mt-5">
+            <a href="#" class="btn btn-outline-primary px-4 py-2"
+              >View All Events</a
+            >
+          </div>
+        </div>
+      </section>
+    </Evnet-section>
+
+    <!-- footer -->
+    <!-- Footer -->
+    <footer
+      class="bg-dark text-white pt-5 pb-4 position-relative overflow-hidden"
+    >
+      <!-- Animated background elements -->
+      <div class="position-absolute top-0 start-0 w-100 h-100 opacity-10">
+        <div class="footer-dots"></div>
+      </div>
+
+      <div class="container position-relative">
+        <div class="row g-4">
+          <!-- About Section -->
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-card">
+              <h5 class="text-uppercase mb-4 fw-bold">About BrightMinds</h5>
+              <p class="mb-4">
+                Empowering students through innovative education since 2010. Our
+                mission is to make quality learning accessible to everyone.
+              </p>
+              <div class="social-icons">
+                <a
+                  href="#"
+                  class="btn btn-icon btn-outline-light rounded-circle m-1"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+                <a
+                  href="#"
+                  class="btn btn-icon btn-outline-light rounded-circle m-1"
+                >
+                  <i class="fab fa-twitter"></i>
+                </a>
+                <a
+                  href="#"
+                  class="btn btn-icon btn-outline-light rounded-circle m-1"
+                >
+                  <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a
+                  href="#"
+                  class="btn btn-icon btn-outline-light rounded-circle m-1"
+                >
+                  <i class="fab fa-instagram"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="col-lg-2 col-md-6">
+            <div class="footer-card">
+              <h5 class="text-uppercase mb-4 fw-bold">Quick Links</h5>
+              <ul class="list-unstyled footer-links">
+                <li class="mb-2">
+                  <a
+                    href="#!"
+                    class="text-white text-decoration-none hover-underline"
+                    >Home</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#!"
+                    class="text-white text-decoration-none hover-underline"
+                    >About Us</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#!"
+                    class="text-white text-decoration-none hover-underline"
+                    >Courses</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#!"
+                    class="text-white text-decoration-none hover-underline"
+                    >Admissions</a
+                  >
+                </li>
+                <li class="mb-2">
+                  <a
+                    href="#!"
+                    class="text-white text-decoration-none hover-underline"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-card">
+              <h5 class="text-uppercase mb-4 fw-bold">Contact Us</h5>
+              <ul class="list-unstyled contact-info">
+                <li class="mb-3 d-flex align-items-start">
+                  <i class="fas fa-map-marker-alt mt-1 me-3"></i>
+                  <span>123 Education St, Learning City</span>
+                </li>
+                <li class="mb-3 d-flex align-items-start">
+                  <i class="fas fa-phone-alt mt-1 me-3"></i>
+                  <span>+1 234 567 890</span>
+                </li>
+                <li class="mb-3 d-flex align-items-start">
+                  <i class="fas fa-envelope mt-1 me-3"></i>
+                  <span>info@brightminds.edu</span>
+                </li>
+                <li class="mb-3 d-flex align-items-start">
+                  <i class="fas fa-clock mt-1 me-3"></i>
+                  <span>Mon-Fri: 9AM - 5PM</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="col-lg-3 col-md-6">
+            <div class="footer-card">
+              <h5 class="text-uppercase mb-4 fw-bold">Newsletter</h5>
+              <p class="mb-3">
+                Subscribe to get updates on new courses and events.
+              </p>
+              <div class="input-group mb-3">
+                <input
+                  type="email"
+                  class="form-control bg-transparent text-white border-light"
+                  placeholder="Your Email"
+                />
+                <button class="btn btn-primary" type="button">
+                  <i class="fas fa-paper-plane"></i>
+                </button>
+              </div>
+              <div class="form-text text-white-50">
+                We'll never share your email.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Divider -->
+        <div class="my-4 border-top border-secondary"></div>
+
+        <!-- Copyright -->
+        <div class="row align-items-center">
+          <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+            <p class="mb-0 text-white-50">
+              &copy; 2023 BrightMinds. All rights reserved.
+            </p>
+          </div>
+          <div class="col-md-6 text-center text-md-end">
+            <div class="footer-legal-links">
+              <a
+                href="#!"
+                class="text-white-50 text-decoration-none me-3 hover-underline"
+                >Privacy Policy</a
+              >
+              <a
+                href="#!"
+                class="text-white-50 text-decoration-none me-3 hover-underline"
+                >Terms of Use</a
+              >
+              <a
+                href="#!"
+                class="text-white-50 text-decoration-none hover-underline"
+                >Sitemap</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!--Main Navigation-->
+    <script
+      type="text/javascript"
+      src="https://cdnjs.cloudflare.com/ajax/libs/mdb-ui-kit/6.4.0/mdb.min.js"
+    ></script>
+  </body>
+</html>

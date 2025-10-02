@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | BrightMinds</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/contact.css" />
+  </head>
+  <body>
+    <!-- Animated Header -->
+    <section class="contact-header text-center">
+      <div class="container header-content">
+        <nav
+          class="navbar navbar-expand-lg navbar-dark fixed-top"
+          style="z-index: 2000; background-color: rgba(0, 0, 0, 0.7)"
+        >
+          <div class="container-fluid">
+            <!-- Navbar Brand/Logo -->
+            <a class="navbar-brand" href="#">
+              <strong>BrightMinds</strong>
+            </a>
+
+            <!-- Mobile Toggle Button (Always Visible) -->
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-mdb-toggle="collapse"
+              data-mdb-target="#navbarMainContent"
+              aria-controls="navbarMainContent"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <i class="fas fa-bars"></i>
+            </button>
+
+            <!-- Collapsible Content -->
+            <div class="collapse navbar-collapse" id="navbarMainContent">
+              <!-- Left Side Links -->
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                  <a
+                    class="nav-link active"
+                    aria-current="page"
+                    href="../index.html"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./contact.html" rel="nofollow"
+                    >Contact</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./courses.html" rel="nofollow"
+                    >Courses</a
+                  >
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="./adimssion.html" rel="nofollow"
+                    >Admission</a
+                  >
+                </li>
+              </ul>
+
+              <!-- Right Side Icons -->
+              <ul class="navbar-nav list-inline">
+                <li class="nav-item">
+                  <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                    <i class="fab fa-facebook-f"></i>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                    <i class="fab fa-twitter"></i>
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                    <i class="fab fa-github"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <h1 class="display-4 fw-bold mb-4 fade-in">Get In Touch With Us</h1>
+        <p class="lead mb-5 fade-in delay-1">
+          Have questions about our programs, admissions, or anything else? We're
+          here to help!
+        </p>
+        <div class="d-flex justify-content-center fade-in delay-2">
+          <a href="#contact-form" class="btn btn-light btn-lg px-4 me-3"
+            >Send a Message</a
+          >
+          <a href="#contact-info" class="btn btn-outline-light btn-lg px-4"
+            >Contact Info</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Information Cards -->
+    <section class="py-5" id="contact-info">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">How Can We Help You?</h2>
+          <p class="text-muted">Choose your preferred method of contact</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 fade-in">
+            <div class="contact-card p-4 text-center h-100">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h3>Visit Us</h3>
+              <p class="text-muted">
+                123 Education Street<br />Learning City, LC 12345
+              </p>
+              <a href="#map" class="btn btn-outline-primary mt-3"
+                >View on Map</a
+              >
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-in delay-1">
+            <div class="contact-card p-4 text-center h-100">
+              <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+              </div>
+              <h3>Call Us</h3>
+              <p class="text-muted">
+                +1 (234) 567-8900<br />Mon-Fri, 9:00 AM - 5:00 PM
+              </p>
+              <a href="tel:+12345678900" class="btn btn-outline-primary mt-3"
+                >Call Now</a
+              >
+            </div>
+          </div>
+
+          <div class="col-md-4 fade-in delay-2">
+            <div class="contact-card p-4 text-center h-100">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h3>Email Us</h3>
+              <p class="text-muted">
+                info@brightminds.edu<br />admissions@brightminds.edu
+              </p>
+              <a
+                href="mailto:info@brightminds.edu"
+                class="btn btn-outline-primary mt-3"
+                >Send Email</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form and Map -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6 fade-in">
+            <div class="contact-form" id="contact-form">
+              <h2 class="fw-bold mb-4">Send Us a Message</h2>
+              <form>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-group mb-3">
+                      <label for="name" class="form-label">Full Name</label>
+                      <input
+                        type="text"
+                        class="form-control"
+                        id="name"
+                        placeholder="John Doe"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="form-group mb-3">
+                      <label for="email" class="form-label"
+                        >Email Address</label
+                      >
+                      <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        placeholder="john@example.com"
+                        required
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group mb-3">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="subject"
+                    placeholder="What's this about?"
+                  />
+                </div>
+
+                <div class="form-group mb-4">
+                  <label for="message" class="form-label">Your Message</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    rows="5"
+                    placeholder="Type your message here..."
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn submit-btn">
+                  Send Message <i class="fas fa-paper-plane ms-2"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-6 fade-in delay-1">
+            <div class="map-container" id="map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d105689.33584172662!2d71.44337432324215!3d34.01558242507141!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38d917b90f0e79cf%3A0xa816b2637558a412!2sPeshawar%2C%20Khyber%20Pakhtunkhwa%2C%20Pakistan!5e0!3m2!1sen!2s!4v1689877155430!5m2!1sen!2s"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Frequently Asked Questions</h2>
+          <p class="text-muted">Find quick answers to common questions</p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="accordion" id="faqAccordion">
+              <div class="faq-item">
+                <div class="faq-header" id="headingOne">
+                  <button
+                    class="btn btn-link w-100 text-start py-3 px-4"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                  >
+                    <i class="fas fa-question-circle me-2 text-primary"></i> How
+                    do I apply for admission?
+                  </button>
+                </div>
+                <div
+                  id="collapseOne"
+                  class="collapse show"
+                  aria-labelledby="headingOne"
+                  data-parent="#faqAccordion"
+                >
+                  <div class="p-4">
+                    <p>
+                      You can apply online through our admissions portal. Create
+                      an account, fill out the application form, upload required
+                      documents, and submit your application. Our admissions
+                      team will review it and get back to you within 7-10
+                      business days.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-header" id="headingTwo">
+                  <button
+                    class="btn btn-link w-100 text-start py-3 px-4 collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                  >
+                    <i class="fas fa-question-circle me-2 text-primary"></i>
+                    What are the tuition fees?
+                  </button>
+                </div>
+                <div
+                  id="collapseTwo"
+                  class="collapse"
+                  aria-labelledby="headingTwo"
+                  data-parent="#faqAccordion"
+                >
+                  <div class="p-4">
+                    <p>
+                      Tuition fees vary by program. Our undergraduate programs
+                      start at $12,000 per semester, while graduate programs
+                      start at $15,000 per semester. We offer various
+                      scholarships and financial aid options. Please contact our
+                      financial aid office for personalized information.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-header" id="headingThree">
+                  <button
+                    class="btn btn-link w-100 text-start py-3 px-4 collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree"
+                  >
+                    <i class="fas fa-question-circle me-2 text-primary"></i> Do
+                    you offer online courses?
+                  </button>
+                </div>
+                <div
+                  id="collapseThree"
+                  class="collapse"
+                  aria-labelledby="headingThree"
+                  data-parent="#faqAccordion"
+                >
+                  <div class="p-4">
+                    <p>
+                      Yes! We offer a wide range of online courses across all
+                      our programs. Many of our degrees can be completed
+                      entirely online. Visit our online learning section to
+                      explore available courses and programs.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="faq-item">
+                <div class="faq-header" id="headingFour">
+                  <button
+                    class="btn btn-link w-100 text-start py-3 px-4 collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour"
+                  >
+                    <i class="fas fa-question-circle me-2 text-primary"></i>
+                    When is the next campus tour?
+                  </button>
+                </div>
+                <div
+                  id="collapseFour"
+                  class="collapse"
+                  aria-labelledby="headingFour"
+                  data-parent="#faqAccordion"
+                >
+                  <div class="p-4">
+                    <p>
+                      We conduct campus tours every Tuesday and Thursday at 10
+                      AM and 2 PM. You can schedule a tour through our website
+                      or by calling the admissions office. Virtual tours are
+                      also available 24/7 on our website.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="text-center mt-5">
+              <p>
+                Didn't find your answer?
+                <a href="#contact-form" class="text-primary"
+                  >Contact us directly</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-primary text-white">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-4">Ready to Start Your Educational Journey?</h2>
+        <p class="lead mb-5">
+          Join thousands of students who have transformed their lives with
+          BrightMinds Education
+        </p>
+        <div class="d-flex justify-content-center flex-wrap gap-3">
+          <a href="#" class="btn btn-light btn-lg px-4">Apply Now</a>
+          <a href="#" class="btn btn-outline-light btn-lg px-4">Request Info</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/contact.js"></script>
+  </body>
+</html>

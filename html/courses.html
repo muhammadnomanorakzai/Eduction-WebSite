@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Courses | BrightMinds</title>
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/courses.css" />
+  </head>
+  <body>
+    <!-- Navigation (Same as your main site) -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark fixed-top"
+      style="z-index: 2000; background-color: rgba(0, 0, 0, 0.7)"
+    >
+      <div class="container-fluid">
+        <!-- Navbar Brand/Logo -->
+        <a class="navbar-brand" href="#">
+          <strong>BrightMinds</strong>
+        </a>
+
+        <!-- Mobile Toggle Button (Always Visible) -->
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-mdb-toggle="collapse"
+          data-mdb-target="#navbarMainContent"
+          aria-controls="navbarMainContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Collapsible Content -->
+        <div class="collapse navbar-collapse" id="navbarMainContent">
+          <!-- Left Side Links -->
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active"
+                aria-current="page"
+                href="../index.html"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./contact.html" rel="nofollow"
+                >Contact</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./courses.html" rel="nofollow"
+                >Courses</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="./adimssion.html" rel="nofollow"
+                >Admission</a
+              >
+            </li>
+          </ul>
+
+          <!-- Right Side Icons -->
+          <ul class="navbar-nav list-inline">
+            <li class="nav-item">
+              <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                <i class="fab fa-twitter"></i>
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#" rel="nofollow" target="_blank">
+                <i class="fab fa-github"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section (Animated) -->
+    <section class="courses-hero">
+      <div class="container hero-content">
+        <h1 class="hero-title mb-4">Explore Our Courses</h1>
+        <p class="hero-subtitle">
+          Designed to transform your future with industry-leading education
+        </p>
+        <div class="d-flex justify-content-center gap-3 mt-4">
+          <a href="#courses" class="btn btn-light btn-lg px-4 py-3 floating-btn"
+            >Browse Courses</a
+          >
+          <a href="#apply" class="btn btn-outline-light btn-lg px-4 py-3"
+            >Apply Now</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Course Categories (Interactive Filter) -->
+    <section class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Find Your Perfect Course</h2>
+          <p class="text-muted">
+            Filter by category to discover what suits you best
+          </p>
+        </div>
+
+        <ul class="nav category-filter justify-content-center mb-5">
+          <li class="nav-item">
+            <a class="nav-link active" href="#" data-filter="all"
+              >All Courses</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-filter="technology">Technology</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-filter="business">Business</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-filter="health"
+              >Health Sciences</a
+            >
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-filter="arts">Arts & Design</a>
+          </li>
+        </ul>
+
+        <div class="row g-4" id="courses">
+          <!-- Course 1 -->
+          <div class="col-lg-4 col-md-6" data-category="technology">
+            <div class="course-card">
+              <span class="course-badge">New</span>
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                class="img-fluid course-img"
+                alt="Web Development"
+              />
+              <div class="p-4">
+                <h3>Web Development</h3>
+                <p class="text-muted">
+                  Master HTML, CSS, JavaScript, and modern frameworks like React
+                  and Node.js.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <span class="text-primary fw-bold">6 Months</span>
+                  <a href="#" class="btn btn-sm btn-outline-primary"
+                    >Enroll Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Course 2 -->
+          <div class="col-lg-4 col-md-6" data-category="business">
+            <div class="course-card">
+              <span class="course-badge">Popular</span>
+              <img
+                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                class="img-fluid course-img"
+                alt="Business Management"
+              />
+              <div class="p-4">
+                <h3>Business Management</h3>
+                <p class="text-muted">
+                  Learn leadership, strategy, and entrepreneurship from industry
+                  experts.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <span class="text-primary fw-bold">1 Year</span>
+                  <a href="#" class="btn btn-sm btn-outline-primary"
+                    >Enroll Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Course 3 -->
+          <div class="col-lg-4 col-md-6" data-category="health">
+            <div class="course-card">
+              <img
+                src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                class="img-fluid course-img"
+                alt="Medical Sciences"
+              />
+              <div class="p-4">
+                <h3>Medical Sciences</h3>
+                <p class="text-muted">
+                  Comprehensive training in anatomy, pharmacology, and clinical
+                  practice.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <span class="text-primary fw-bold">2 Years</span>
+                  <a href="#" class="btn btn-sm btn-outline-primary"
+                    >Enroll Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Course 4 -->
+          <div class="col-lg-4 col-md-6" data-category="technology">
+            <div class="course-card">
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                class="img-fluid course-img"
+                alt="Data Science"
+              />
+              <div class="p-4">
+                <h3>Data Science</h3>
+                <p class="text-muted">
+                  Learn Python, machine learning, and big data analytics.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <span class="text-primary fw-bold">8 Months</span>
+                  <a href="#" class="btn btn-sm btn-outline-primary"
+                    >Enroll Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Course 5 -->
+          <div class="col-lg-4 col-md-6" data-category="arts">
+            <div class="course-card">
+              <span class="course-badge">Creative</span>
+              <img
+                src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                class="img-fluid course-img"
+                alt="Graphic Design"
+              />
+              <div class="p-4">
+                <h3>Graphic Design</h3>
+                <p class="text-muted">
+                  Master Adobe Photoshop, Illustrator, and UI/UX design
+                  principles.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <span class="text-primary fw-bold">6 Months</span>
+                  <a href="#" class="btn btn-sm btn-outline-primary"
+                    >Enroll Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Course 6 -->
+          <div class="col-lg-4 col-md-6" data-category="business">
+            <div class="course-card">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+                class="img-fluid course-img"
+                alt="Digital Marketing"
+              />
+              <div class="p-4">
+                <h3>Digital Marketing</h3>
+                <p class="text-muted">
+                  SEO, social media, and content marketing strategies.
+                </p>
+                <div
+                  class="d-flex justify-content-between align-items-center mt-4"
+                >
+                  <span class="text-primary fw-bold">4 Months</span>
+                  <a href="#" class="btn btn-sm btn-outline-primary"
+                    >Enroll Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="text-center mt-5">
+          <a href="#" class="btn btn-primary px-4 py-2">View All Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section (Animated Numbers) -->
+    <section class="py-5 bg-primary text-white">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-3 text-center">
+            <div class="stat-number" data-count="150">0</div>
+            <h5>Courses Offered</h5>
+          </div>
+          <div class="col-md-3 text-center">
+            <div class="stat-number" data-count="500">0</div>
+            <h5>Expert Instructors</h5>
+          </div>
+          <div class="col-md-3 text-center">
+            <div class="stat-number" data-count="10000">0</div>
+            <h5>Students Enrolled</h5>
+          </div>
+          <div class="col-md-3 text-center">
+            <div class="stat-number" data-count="95">0</div>
+            <h5>Success Rate</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials (Animated Carousel) -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">What Our Students Say</h2>
+          <p class="text-muted">Success stories from our alumni</p>
+        </div>
+
+        <div
+          id="testimonialCarousel"
+          class="carousel slide"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="testimonial-card">
+                <div class="d-flex align-items-center mb-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/women/32.jpg"
+                    class="rounded-circle me-3"
+                    width="60"
+                    alt="Student"
+                  />
+                  <div>
+                    <h5 class="mb-1">Sarah Johnson</h5>
+                    <p class="text-muted mb-0">Web Development Graduate</p>
+                  </div>
+                </div>
+                <p>
+                  "The hands-on projects at BrightMinds gave me the skills to
+                  land my dream job at a tech startup. The instructors were
+                  incredibly supportive!"
+                </p>
+                <div class="text-warning">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="testimonial-card">
+                <div class="d-flex align-items-center mb-4">
+                  <img
+                    src="https://randomuser.me/api/portraits/men/45.jpg"
+                    class="rounded-circle me-3"
+                    width="60"
+                    alt="Student"
+                  />
+                  <div>
+                    <h5 class="mb-1">Michael Chen</h5>
+                    <p class="text-muted mb-0">Business Graduate</p>
+                  </div>
+                </div>
+                <p>
+                  "The practical case studies and industry connections helped me
+                  launch my own company right after graduation."
+                </p>
+                <div class="text-warning">
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star"></i>
+                  <i class="fas fa-star-half-alt"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="prev"
+          >
+            <span
+              class="carousel-control-prev-icon bg-primary rounded-circle p-3"
+              aria-hidden="true"
+            ></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#testimonialCarousel"
+            data-bs-slide="next"
+          >
+            <span
+              class="carousel-control-next-icon bg-primary rounded-circle p-3"
+              aria-hidden="true"
+            ></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action (Floating Button) -->
+    <section class="py-5 bg-dark text-white text-center">
+      <div class="container">
+        <h2 class="fw-bold mb-4">Ready to Transform Your Future?</h2>
+        <p class="lead mb-5">
+          Join thousands of students who have achieved their dreams with
+          BrightMinds
+        </p>
+        <a href="#apply" class="btn btn-primary btn-lg px-4 py-3 floating-btn"
+          >Apply Now</a
+        >
+      </div>
+    </section>
+
+    <!-- Footer (Same as your main site) -->
+    <footer class="bg-dark text-white pt-5 pb-4">
+      <!-- Your existing footer code -->
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/courses.js"></script>
+  </body>
+</html>

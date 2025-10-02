@@ -1,0 +1,325 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--light-color);
+  overflow-x: hidden;
+}
+
+/* Carousel styling */
+#introCarousel,
+.carousel-inner,
+.carousel-item,
+.carousel-item.active {
+  height: 100vh;
+}
+
+@import url(https://fonts.googleapis.com/css?family=Anonymous+Pro);
+/* Base */
+/* body {
+  padding: 0;
+  margin: 0;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+} */
+/* h1 {
+  color: hsl(0, 0%, 68%);
+  font-weight: bold;
+  font-family: "Anonymous Pro", monospace;
+  letter-spacing: 7px;
+  overflow: hidden;
+  border-right: 2px solid hsl(0, 0%, 80%);
+  white-space: nowrap;
+  animation: typewriter 4s steps(44) 1s 1 normal both,
+    blinkTextCursor 500ms infinite;
+}
+
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 710px;
+  }
+}
+@keyframes blinkTextCursor {
+  from {
+    border-right-color: hsl(0, 0%, 80%);
+  }
+  to {
+    border-right-color: transparent;
+  }
+} */
+
+.carousel-item:nth-child(1) {
+  background-image: url("../assets/images/navbar-bg-image.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.carousel-item:nth-child(2) {
+  background-image: url("../assets/images/istockphoto.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+.carousel-item:nth-child(3) {
+  background-image: url("../assets/images/portrait.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+}
+
+/* Height for devices larger than 576px */
+@media (min-width: 992px) {
+  #introCarousel {
+    margin-top: -58.59px;
+  }
+}
+
+.navbar .nav-link {
+  color: lightgray !important; /* Orange color example */
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: orange !important; /* Lighter orange on hover */
+}
+
+/* @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");   */
+
+.three-sections {
+  display: flex;
+  /* margin-top: 5rem; */
+  gap: 20px;
+  justify-content: center;
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.text-center {
+  margin-top: 5rem;
+}
+
+.three-sections a {
+  /* margin-top: 30rem; */
+  flex: 1 1 300px;
+  text-align: center;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.three-sections a:hover {
+  background-color: #e2aa10;
+  color: white;
+  transform: scale(1.05);
+  border-radius: 10px;
+}
+
+.three-sections a i {
+  margin-right: 10px;
+  font-size: 20px;
+  color: #e2aa10; /* golden-style for educational theme */
+}
+
+.three-sections a:hover i {
+  color: white;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+}
+.card {
+  /* margin: 20px; */
+  padding: 25px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+/* course css */
+/* Main Container */
+.course-section {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+/* Common Side Styles */
+.left-side,
+.right-side {
+  box-sizing: border-box;
+  padding: 40px 25px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Left Side Specific */
+.left-side {
+  background-color: lightgray;
+  color: rgb(9, 88, 114);
+  flex: 1;
+  min-width: 50%;
+}
+
+/* Right Side Specific */
+.right-side {
+  background-color: orange;
+  color: #f5f5f5;
+  flex: 1;
+  min-width: 50%;
+}
+
+/* Responsive Adjustments for All Screens */
+@media (min-width: 576px) {
+  .left-side,
+  .right-side {
+    padding: 60px 40px;
+  }
+}
+
+@media (min-width: 768px) {
+  .left-side,
+  .right-side {
+    padding: 80px 50px;
+  }
+  .left-side {
+    padding-top: 156px;
+  }
+}
+
+@media (min-width: 992px) {
+  .left-side,
+  .right-side {
+    padding: 100px 60px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .left-side,
+  .right-side {
+    padding: 120px 70px;
+  }
+}
+
+.course-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* footer work */
+
+footer {
+  position: relative;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  transition: all 0.3s ease;
+}
+
+.footer-dots {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(#ffffff 1px, transparent 1px);
+  background-size: 15px 15px;
+  animation: subtleMove 20s infinite linear;
+}
+
+@keyframes subtleMove {
+  0% {
+    transform: translateY(0) translateX(0);
+  }
+  50% {
+    transform: translateY(-10px) translateX(10px);
+  }
+  100% {
+    transform: translateY(0) translateX(0);
+  }
+}
+
+.footer-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.hover-underline {
+  position: relative;
+  display: inline-block;
+}
+
+.hover-underline::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -2px;
+  left: 0;
+  background-color: #ffffff;
+  transition: width 0.3s ease;
+}
+
+.hover-underline:hover::after {
+  width: 100%;
+}
+
+.btn-icon {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.btn-icon:hover {
+  transform: scale(1.1) rotate(5deg);
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.contact-info li {
+  transition: transform 0.3s ease;
+}
+
+.contact-info li:hover {
+  transform: translateX(5px);
+}
+
+.footer-links li {
+  transition: transform 0.3s ease;
+}
+
+.footer-links li:hover {
+  transform: translateX(5px);
+}
+
+.input-group .btn:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .footer-card {
+    margin-bottom: 1rem;
+  }
+}
